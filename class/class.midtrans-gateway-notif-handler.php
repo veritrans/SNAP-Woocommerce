@@ -41,7 +41,7 @@ class WC_Gateway_Midtrans_Notif_Handler
     $input_source = "php://input";
     $raw_notification = json_decode(file_get_contents($input_source), true);
     echo esc_html("Notification Received: \n");
-    print_r($raw_notification);
+    echo esc_html( print_r($raw_notification, true) );
     WC_Midtrans_Logger::log( print_r($raw_notification, true), 'midtrans-notif' );
     header('Connection: close');
     header('Content-Length: '.ob_get_length());
