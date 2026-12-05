@@ -54,7 +54,7 @@ Payment Method Feature:
 5. Go to menu **WooCommerce > Settings > Payment > Midtrans > Manage**, fill the configuration fields.
 	* Fill **Title** with text button that you want to display to customer
 	* Select **Environment**, Sandbox is for testing transaction, Production is for real transaction
-	* Fill in the **client key** & **server key** with your corresonding [Midtrans&nbsp; account](https://dashboard.midtrans.com/) credentials
+	* Fill in the **client key** & **server key** with your corresponding [Midtrans&nbsp; account](https://dashboard.midtrans.com/) credentials
 	* Note: key for Sandbox & Production is different, make sure you use the correct one.
 	* Other configuration are optional, you may leave it as is.
 
@@ -233,7 +233,7 @@ If you want it to be applied to just some specific Payment Option (e.g: the defa
 <details><summary>Click to expand info</summary>
 <br>
 
-In general use-case, you don't need to do what explained in this section. This section is relevent only in case **you want to know/clean-up/remove** `wp_options` config values created by this plugin. Those config values are located under your WP's database SQL table `wp_options` with record's name prefix `woocommerce_midtrans_`. 
+In general use-case, you don't need to do what explained in this section. This section is relevant only in case **you want to know/clean-up/remove** `wp_options` config values created by this plugin. Those config values are located under your WP's database SQL table `wp_options` with record's name prefix `woocommerce_midtrans_`. 
 	
 You can also find it by executing this SQL on your WP's database to find those values:
 ```sql
